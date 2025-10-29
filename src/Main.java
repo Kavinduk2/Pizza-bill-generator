@@ -81,7 +81,7 @@ public class Main {
                 }
             }
             else if (choice == 2){
-                System.out.println("1.Veg pizza\n2.Non veg pizza \nDo you want veg or non veg(1 for veg 2 for Non veg) : ");
+                System.out.println("1.Veg pizza \n2.Non veg pizza \nDo you want veg or non veg (1 for veg 2 for Non veg) : ");
                 int vegChoice = scanner.nextInt();
                 if (vegChoice == 1){
                     DeluxePizza dp = new DeluxePizza(false);
@@ -105,11 +105,11 @@ public class Main {
                     }else if(takeAwayChoice == 2){
                         dp.printBill();
                     }else{
-                        System.out.println("Wrong choice");
+                        System.out.println("Wrong choice!");
                     }
                 }    
                 else{
-                    System.out.println("Wrong choice");
+                    System.out.println("Wrong choice!");
                 }
             }
         
