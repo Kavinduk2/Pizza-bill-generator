@@ -1,26 +1,51 @@
 🍕 Pizza Ordering System (Java)
-
-This is a simple console-based Pizza Ordering System written in Java.
-Users can choose between Normal Pizza and Deluxe Pizza, select veg/non-veg, and optionally add extra cheese, extra toppings, and takeaway.
-The system calculates the total bill and prints it at the end.
+🎓 University OOP Project
+This is a simple console-based Pizza Ordering System written in Java to demonstrate Object-Oriented Programming principles.
 
 ▶️ How to Run
+To run this project on your local machine, follow these terminal commands:
 
 Compile the code:
 
-`javac Main.java`
+Bash
 
-
+javac Main.java
 Run the program:
 
+Bash
+
 java Main
-
 📌 Features
+The system includes a variety of interactive features:
 
-Choose normal or deluxe pizzas
+Pizza Selection
 
-Veg and non-veg options
+Choose between Normal Pizza or Deluxe Pizza.
 
-Add-ons: extra cheese, extra toppings, takeaway
+Select Veg or Non-Veg base options.
 
-Automatic bill generation
+Customization (Add-ons)
+
+🧀 Extra Cheese: Add more cheese to your order.
+
+🍅 Extra Toppings: Customize with additional toppings.
+
+🛍️ Takeaway: Option to add a packaging charge for takeaway.
+
+Automatic Billing
+
+The system tracks all selections in real-time.
+
+Generates a final itemized receipt upon checkout.
+
+💻 Sample Output
+Tip: Adding a "Quote" block like this in your README is great for showing what the user sees in the console!
+
+Plaintext
+
+Pizza Type: Deluxe Non-Veg
+Extra Cheese: Added
+Extra Toppings: Added
+Takeaway: Yes
+--------------------------
+Total Bill: 650.00
